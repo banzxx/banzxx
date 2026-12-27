@@ -1,38 +1,55 @@
 <div align="center">
 
-# banzxx
-
-### Just exploring the digital world.
-
-A personal corner on GitHub. Not a developer portfolio, just a place to keep things I find interesting, experiment, and leave a little mark on the internet.
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0f172a,100:334155&height=150&section=header&text=banzxx&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" alt="banzxx banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:1e293b,100:475569&height=190&section=header&text=banzxx&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=exploring%20the%20digital%20world&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="banzxx profile banner" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/banzxx)
+### A personal corner of the internet.
+
+*Curiosity first. Everything else, one discovery at a time.*
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=white)](https://github.com/banzxx)
+[![Profile views](https://komarev.com/ghpvc/?username=banzxx&style=flat-square&color=64748b&label=visitors)](https://github.com/banzxx)
 
 </div>
 
 ---
 
-## ✦ A little about me
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ✦ About me
 
 - 🇧🇷 Based in Brazil
-- 🧭 Curious about technology, digital projects, and the internet
-- 🎮 Usually somewhere between games and new discoveries
-- 🌱 Here to explore, learn, and save interesting things along the way
+- 🧭 Curious about technology and the internet
+- 🎮 Into games and digital worlds
+- 🌱 Always finding something new to explore
 
-## ✧ Around here
+</td>
+<td width="50%" valign="top">
 
-This profile is a small personal space. You may find experiments, useful links, things I'm exploring, or simply a few ideas worth keeping.
+### ✧ What you'll find here
+
+This isn't a developer portfolio. It's a personal space to:
+
+- Keep interesting things
+- Explore digital projects
+- Experiment without pressure
+- Collect ideas along the way
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-*Quiet profile. Curious mind.*
+**No big claims. Just a curious mind and an open tab.**
 
-![Profile views](https://komarev.com/ghpvc/?username=banzxx&style=flat&color=64748b&label=PROFILE+VIEWS)
+<sub>Thanks for stopping by.</sub>
 
 </div>
